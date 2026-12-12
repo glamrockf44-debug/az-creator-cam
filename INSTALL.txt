@@ -1,0 +1,76 @@
+AZ Creator Cam 1.0.0 - by Azrael
+================================
+
+What it is
+----------
+A Zeus mod for Eaglercraft 26.3 (and 26.2) with filming tools for YouTube
+clips: a REC dot and timer, a 3-2-1 countdown, clean mode, letterbox bars,
+a thirds grid, title cards, info overlays, smooth look, FOV / zoom and PNG
+snapshots. The 1.8 and 1.12 clients have no mod support.
+
+Install (import)
+----------------
+1. Open https://eaglercraft.com/play?version=26.3 and click LAUNCH GAME.
+2. Drag AZ-Creator-Cam-1.0.0.zip onto the game window
+   (or: Mods > Import mod > Choose a .zip or .lua file... and pick the zip).
+   Mods is on the title screen, next to Options...
+3. Click Install. It shows up in the Mods list as "AZ Creator Cam", Enabled.
+4. Join or create a world and press K (or type /cam in chat) for the menu.
+
+Keys
+----
+K        open the Creator Cam menu
+F8       start / stop REC (with the 3-2-1 countdown)
+F9       clean mode on / off (hides hotbar, hearts, crosshair, chat...)
+F7       smooth look on / off
+F6       take a snapshot (PNG goes to your Downloads folder)
+Z (hold) zoom in
+Change any key: Mods > AZ Creator Cam > Settings.
+
+On a Chromebook the top row has no F-keys. Hold Search and press the number:
+  F8 = Search + 8      F9 = Search + 9      F6 = Search + 6
+  F7 = Search + 7
+
+Touch screens (no keyboard)
+---------------------------
+Open the pause menu. On the right are three buttons from this mod:
+  Start REC / Stop REC   starts or stops the REC overlay
+  Creator Cam            opens the full menu (big buttons, tap friendly)
+  Clean: ON / OFF        turns clean mode on or off
+(Turn these off in the menu: Record > "REC buttons in pause menu".)
+
+How to record a video on a Chromebook
+-------------------------------------
+Mods can't record video. The REC dot and timer are just the look for your
+clip. To actually record, use the Chromebook screen recorder:
+1. Press Ctrl + Shift + Show windows (the key with the boxes, above 6).
+2. In the bar at the bottom, pick Screen record (the video camera icon).
+3. Pick full screen, window or a part of the screen, then start.
+4. Press F8 (Search + 8) in the game to show REC and the countdown.
+5. To finish, tap the red stop button on the shelf at the bottom right.
+The video is saved to your Downloads folder.
+
+Chat commands
+-------------
+/cam                      open the menu
+/cam rec [on|off|now]     REC with countdown (now = skip the countdown)
+/cam clean [on|off]       clean mode
+/cam bars [on|off]        letterbox bars
+/cam grid [on|off]        thirds grid
+/cam title <text>         show a title card, e.g. /cam title AMac
+/cam sub <text>           small line under the title
+/cam countdown [on|off]   3-2-1 countdown
+/cam shot                 take a snapshot
+/cam fov <30-110>         set the field of view
+/cam smooth [on|off]      smooth look
+/cam pan [speed]          slow camera pan
+/cam info [on|off]        FPS, coordinates, clock and keystrokes
+/cam status               show what is on
+
+Not possible from a mod
+-----------------------
+- Recording video (use the screen recorder above).
+- Switching to third person (press F5 yourself).
+- Hiding your hand (press F1 for that; it hides the whole HUD too).
+
+Source: https://github.com/glamrockf44-debug/az-creator-cam

@@ -1,0 +1,14 @@
+{
+  "id": "az-creator-cam",
+  "name": "AZ Creator Cam",
+  "version": "1.0.0",
+  "description": "Filming tools for YouTube clips: REC overlay with timer and 3-2-1 countdown, clean mode, letterbox bars, thirds grid, title cards, info overlays, smooth look, FOV and PNG snapshots. Press K or type /cam.",
+  "authors": ["Azrael"],
+  "icon": "icon.png",
+  "main": "main.lua",
+  "api": 1,
+  "minecraft": ["26.2", "26.3", "26.*"],
+  "permissions": ["gl"],
+  "homepage": "https://github.com/glamrockf44-debug/az-creator-cam",
+  "license": "MIT"
+}
